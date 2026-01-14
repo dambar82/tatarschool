@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<schema version="0.3">
+	<table name="btPdfViewer">
+		<field name="bID" type="I"><key /><unsigned /></field>
+		<field name="pdf_file" type="I"></field>
+		<field name="external_url" type="X"></field>
+		<field name="width" type="I"></field>
+		<field name="height" type="I"></field>
+		<field name="width_size" type="C"></field>
+		<field name="height_size" type="C"></field>
+	</table>
+</schema>

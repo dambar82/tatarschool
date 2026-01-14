@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<schema version="0.3">
+	<table name="btResponsiveEmbed">
+		<field name="bID" type="I">
+			<key />
+			<unsigned />
+		</field>
+		<field name="srcURL" type="X" size="1000"></field>
+		<field name="aspectW" type="I">
+			<unsigned />
+			<notnull />
+			<default value="16" />
+		</field>		
+		<field name="aspectH" type="I">
+			<unsigned />
+			<notnull />
+			<default value="9" />
+		</field>		
+		<field name="cHeight" type="I">
+			<notnull />
+			<default value="0" />
+		</field>
+	</table>
+</schema>
